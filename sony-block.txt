@@ -94,7 +94,7 @@ al02.cdn.update.playstation.net
 a192.d.akamai.net
 playstation.sony.akadns.net
 # ===============================================================
-# Other sony sites
+# Other sony sites - EA, Rockstar etc.
 # ===============================================================
 sonyentertainmentnetwork.com
 gran-turismo.com
@@ -106,6 +106,10 @@ bam.nr-data.net
 easports.com
 eamobile.com
 origin.com
+rockstargames.com
+rsg.sc
+rockstarnorth.com
+take2games.com
 # ===============================================================
 # Youtube
 # ===============================================================
@@ -127,7 +131,8 @@ youtube.com
 ||sonyentertainmentnetwork.com^
 ||gran-turismo.com^
 ||polyphony.co.jp^
-||ea.com^
+||.ea.com^
+||rockstargames.com^
 ||easports.com^
 ||eamobile.com^
 ||origin.com^
