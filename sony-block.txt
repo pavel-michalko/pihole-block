@@ -131,7 +131,7 @@ youtube.com
 ||sonyentertainmentnetwork.com^
 ||gran-turismo.com^
 ||polyphony.co.jp^
-||.ea.com^
+||ea.com^
 ||rockstargames.com^
 ||easports.com^
 ||eamobile.com^
