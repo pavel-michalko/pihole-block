@@ -97,6 +97,7 @@ playstation.sony.akadns.net
 # Other sony sites
 # ===============================================================
 sonyentertainmentnetwork.com
+uef.np.dl.playstation.net
 gran-turismo.com
 polyphony.co.jp
 ea.com
