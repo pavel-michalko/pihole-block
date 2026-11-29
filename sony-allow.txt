@@ -1,11 +1,16 @@
-github.com
-release-assets.githubusercontent.com
-itsplk.github.io
-githubusercontent.com
-github.io
 # ===============================================================
 # ABP-style domains
 # ===============================================================
 @@||github.io^
 @@||github.com^
 @@||githubusercontent.com^
+@@||archive.org^
+@@||prosperostore.net^
+# ===============================================================
+# Exact domains
+# ===============================================================
+#github.com
+#release-assets.githubusercontent.com
+#itsplk.github.io
+#githubusercontent.com
+#github.io
