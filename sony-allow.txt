@@ -1,2 +1,6 @@
-github.com
-githubusercontent.com
+# ===============================================================
+# ABP-style domains
+# ===============================================================
+||github.io^
+||github.com^
+||githubusercontent.com^
