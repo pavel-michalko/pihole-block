@@ -2,3 +2,4 @@ github.com
 release-assets.githubusercontent.com
 itsplk.github.io
 githubusercontent.com
+github.io
